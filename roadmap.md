@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] Ajustar o vídeo de O Terreno para o trecho do segundo 18 ao 50, mantendo tamanho e áudio original
+
 - [x] Publicar o clipe do pôr do sol maior e com o som dos pássaros
 
 - [x] Ajustar o clipe de O Terreno para começar no segundo 18 e verificar a reprodução
