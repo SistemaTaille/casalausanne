@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] Publicar o clipe do pôr do sol maior e com o som dos pássaros
+
 - [x] Ajustar o clipe de O Terreno para começar no segundo 18 e verificar a reprodução
 
 - [x] Incluir o clipe vertical do pôr do sol em O Terreno, sem áudio e em loop, e verificar no computador e celular

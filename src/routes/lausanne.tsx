@@ -2,7 +2,7 @@ import { createFileRoute } from '@tanstack/react-router'
 import { useEffect, useRef, useState } from "react";
 import { ImageCarousel } from "@/components/ImageCarousel";
 import { investimento, formatarValor, formatarData } from "@/lib/investimento";
-import videoPorDoSol from "@/assets/por-do-sol-segundo18.mp4.asset.json";
+import videoPorDoSol from "@/assets/por-do-sol-segundo18-som.mp4.asset.json";
 import posterPorDoSol from "@/assets/por-do-sol-segundo18-capa.jpg.asset.json";
 const plantaTerreo = { url: "/assets/planta-terreo-v6.jpg" };
 
@@ -353,7 +353,7 @@ function Index() {
               playsInline
               controls
               preload="metadata"
-              className="mx-auto aspect-[29/52] w-full max-w-[360px] object-contain"
+              className="mx-auto aspect-[29/52] w-full max-w-[460px] object-contain"
             />
           </div>
         </div>
