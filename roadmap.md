@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] Ajustar o clipe de O Terreno para começar no segundo 18 e verificar a reprodução
+
 - [x] Incluir o clipe vertical do pôr do sol em O Terreno, sem áudio e em loop, e verificar no computador e celular
 
 - [x] Incluir o tópico 09 — Investimento com valores e datas e verificar no computador e celular

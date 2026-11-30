@@ -2,8 +2,8 @@ import { createFileRoute } from '@tanstack/react-router'
 import { useEffect, useRef, useState } from "react";
 import { ImageCarousel } from "@/components/ImageCarousel";
 import { investimento, formatarValor, formatarData } from "@/lib/investimento";
-import videoPorDoSol from "@/assets/por-do-sol-terreno.mp4.asset.json";
-import posterPorDoSol from "@/assets/por-do-sol-terreno-poster.jpg.asset.json";
+import videoPorDoSol from "@/assets/por-do-sol-segundo18.mp4.asset.json";
+import posterPorDoSol from "@/assets/por-do-sol-segundo18-capa.jpg.asset.json";
 const plantaTerreo = { url: "/assets/planta-terreo-v6.jpg" };
 
 
