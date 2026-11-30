@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] Incluir o clipe vertical do pôr do sol em O Terreno, sem áudio e em loop, e verificar no computador e celular
+
 - [x] Incluir o tópico 09 — Investimento com valores e datas e verificar no computador e celular
 
 - [x] Substituir a planta térrea pelo PDF Térrea_1.pdf enviado em 19/10/2026 e verificar a ampliação

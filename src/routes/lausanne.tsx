@@ -2,6 +2,8 @@ import { createFileRoute } from '@tanstack/react-router'
 import { useEffect, useRef, useState } from "react";
 import { ImageCarousel } from "@/components/ImageCarousel";
 import { investimento, formatarValor, formatarData } from "@/lib/investimento";
+import videoPorDoSol from "@/assets/por-do-sol-terreno.mp4.asset.json";
+import posterPorDoSol from "@/assets/por-do-sol-terreno-poster.jpg.asset.json";
 const plantaTerreo = { url: "/assets/planta-terreo-v6.jpg" };
 
 
@@ -317,16 +319,14 @@ function Index() {
             </h2>
           </div>
         </div>
-        <div className="mx-auto grid max-w-[1600px] gap-16 px-6 py-20 md:grid-cols-12 md:px-12 md:py-28">
-          <div className="md:col-span-5">
+        <div className="mx-auto grid max-w-[1600px] items-center gap-12 px-6 py-20 md:grid-cols-12 md:gap-16 md:px-12 md:py-28">
+          <div className="md:col-span-7">
             <p className="text-base font-light leading-relaxed text-muted-foreground md:text-lg">
               Implantado em ponto privilegiado do Condomínio Serra Azul, o terreno garante vista aberta para
               o horizonte e um pôr do sol contemplado todos os dias — sem construções que possam interromper
               a paisagem no futuro.
             </p>
-          </div>
-          <div className="md:col-span-7">
-            <div className="grid grid-cols-2 gap-x-6 gap-y-10 md:grid-cols-3">
+            <div className="mt-12 grid grid-cols-2 gap-x-6 gap-y-10 md:grid-cols-3">
               {[
                 { label: "Testada", value: "14,94", unit: "m" },
                 { label: "Profundidade", value: "40,00", unit: "m" },
@@ -341,6 +341,20 @@ function Index() {
                 </div>
               ))}
             </div>
+          </div>
+          <div className="md:col-span-5">
+            <video
+              src={videoPorDoSol.url}
+              poster={posterPorDoSol.url}
+              aria-label="Vista real do pôr do sol da Casa Lausanne"
+              autoPlay
+              muted
+              loop
+              playsInline
+              controls
+              preload="metadata"
+              className="mx-auto aspect-[29/52] w-full max-w-[360px] object-contain"
+            />
           </div>
         </div>
       </section>
