@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] Filtrar o áudio do vídeo de 18 a 50 segundos para reduzir conversas e destacar os pássaros (isolamento completo não garantido)
+
 - [x] Ajustar o vídeo de O Terreno para o trecho do segundo 18 ao 50, mantendo tamanho e áudio original
 
 - [x] Publicar o clipe do pôr do sol maior e com o som dos pássaros
