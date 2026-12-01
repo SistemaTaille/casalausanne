@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] Substituir totalmente o áudio original por uma gravação de pássaros com licença CC0, mantendo o vídeo de 18 a 50 segundos
+
 - [x] Filtrar o áudio do vídeo de 18 a 50 segundos para reduzir conversas e destacar os pássaros (isolamento completo não garantido)
 
 - [x] Ajustar o vídeo de O Terreno para o trecho do segundo 18 ao 50, mantendo tamanho e áudio original
