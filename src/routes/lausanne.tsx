@@ -1,7 +1,7 @@
 import { createFileRoute } from '@tanstack/react-router'
 import { useEffect, useRef, useState } from "react";
 import { ImageCarousel } from "@/components/ImageCarousel";
-import { investimento, formatarValor, formatarData } from "@/lib/investimento";
+import { investimento, formatarValor } from "@/lib/investimento";
 const videoPorDoSol = { url: "/assets/por-do-sol-18-50-sem-som.mp4" };
 const posterPorDoSol = { url: "/assets/por-do-sol-segundo18-capa.jpg" };
 const plantaTerreo = { url: "/assets/planta-terreo-v6.jpg" };
@@ -557,18 +557,14 @@ function Index() {
             <p className="kicker text-muted-foreground">09 — Investimento</p>
             <h2 id="investimento-titulo" className="mt-6 font-display text-4xl leading-tight md:text-5xl">Valor do <em className="italic">imóvel</em></h2>
           </div>
-          <dl className="grid gap-10 md:col-span-8 lg:grid-cols-2 lg:gap-8">
-            {investimento.map((periodo) => (
-              <div key={periodo.valor} className="min-w-0 border-t border-gold pt-6">
-                <dt className="kicker text-muted-foreground">
-                  {"ate" in periodo ? <>Até <time dateTime={periodo.ate}>{formatarData(periodo.ate)}</time></> : <>A partir de <time dateTime={periodo.aPartirDe}>{formatarData(periodo.aPartirDe)}</time></>}
-                </dt>
-                <dd className="mt-5 font-display text-3xl leading-tight tracking-normal md:text-4xl">
-                  <span className="mr-2 text-base text-muted-foreground">R$</span>
-                  <span className="whitespace-nowrap">{formatarValor(periodo.valor)}</span>
-                </dd>
-              </div>
-            ))}
+          <dl className="md:col-span-8">
+            <div className="min-w-0 border-t border-gold pt-6">
+              <dt className="sr-only">Valor atual do imóvel</dt>
+              <dd className="font-display text-3xl leading-tight tracking-normal md:text-4xl">
+                <span className="mr-2 text-base text-muted-foreground">R$</span>
+                <span className="whitespace-nowrap">{formatarValor(investimento.valor)}</span>
+              </dd>
+            </div>
           </dl>
         </div>
       </section>

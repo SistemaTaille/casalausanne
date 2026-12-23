@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] Remover o preço antigo e exibir somente R$ 3.180.000,00 na seção Investimento
+
 - [x] Remover totalmente o som do vídeo, mantendo o trecho de 18 a 50 segundos
 
 - [x] Substituir totalmente o áudio original por uma gravação de pássaros com licença CC0, mantendo o vídeo de 18 a 50 segundos
